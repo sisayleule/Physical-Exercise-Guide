@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitLife | Modern Fitness Guide</title>
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="alternate icon" href="favicon.ico">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Background Animation -->
+    <div class="bg-animation">
+        <div class="blob"></div>
+        <div class="blob"></div>
+    </div>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">FitLife <i class="fas fa-heartbeat"></i></div>
+        <div class="nav-links">
+            <button class="nav-btn" onclick="scrollToSection('home')">Home</button>
+            <button class="nav-btn" onclick="scrollToSection('features')">Features</button>
+            <button class="nav-btn" onclick="scrollToSection('exercises')">Exercises</button>
+            <button class="nav-btn" onclick="scrollToSection('about')">About</button>
+            <button class="nav-btn" onclick="toggleTheme()"><i class="fas fa-moon"></i></button>
+            <button class="nav-btn btn-primary" id="loginBtn" onclick="openAuthModal('login')">Login</button>
+            <button class="nav-btn btn-primary" id="registerBtn" onclick="openAuthModal('register')"
+                style="background: linear-gradient(90deg, #4d79ff, #ff4d4d);">Register</button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <h1>Unlock Your Best Self</h1>
+        <p>Discover expert-curated workouts, nutrition guides, and mindfulness practices. Your journey to a healthier
+            you starts here.</p>
+        <button class="hero-btn" onclick="scrollToSection('features')">Get Started <i
+                class="fas fa-arrow-right"></i></button>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features-section">
+        <div class="container">
+            <h2 class="section-title">Why Choose FitLife?</h2>
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-dumbbell"></i></div>
+                    <h3>Expert Workouts</h3>
+                    <p>Access professionally designed workout plans tailored to your fitness level and goals.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-chart-line"></i></div>
+                    <h3>Track Progress</h3>
+                    <p>Monitor your fitness journey with detailed analytics and achievement tracking.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-users"></i></div>
+                    <h3>Community Support</h3>
+                    <p>Join a vibrant community of fitness enthusiasts and share your success stories.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Mobile Friendly</h3>
+                    <p>Access your workouts anywhere, anytime on any device with our responsive design.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-download"></i></div>
+                    <h3>Downloadable Guides</h3>
+                    <p>Get PDF guides for offline access to your favorite workout routines.</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon"><i class="fas fa-heart"></i></div>
+                    <h3>Personalized Plans</h3>
+                    <p>Save your favorite exercises and create custom workout routines that fit your lifestyle.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="stats-section">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number">10K+</div>
+                    <div class="stat-label">Active Users</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">500+</div>
+                    <div class="stat-label">Workout Plans</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">50K+</div>
+                    <div class="stat-label">Workouts Completed</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number">4.9★</div>
+                    <div class="stat-label">User Rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery-section">
+        <div class="container">
+            <h2 class="section-title">Fitness Gallery</h2>
+            <p class="gallery-subtitle">Get inspired by real transformations and workout moments</p>
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1571902943202-507ec2618e8f?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                        alt="Gym Workout">
+                    <div class="gallery-overlay">
+                        <h4>Strength Training</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                        alt="Group Fitness">
+                    <div class="gallery-overlay">
+                        <h4>Group Classes</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1518611012118-696072aa579a?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                        alt="Yoga Practice">
+                    <div class="gallery-overlay">
+                        <h4>Yoga &amp; Flexibility</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1549060279-7e168fcee0c2?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                        alt="Cardio Training">
+                    <div class="gallery-overlay">
+                        <h4>Cardio Workouts</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1574680096145-d05b474e2155?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                        alt="Fitness Motivation">
+                    <div class="gallery-overlay">
+                        <h4>Stay Motivated</h4>
+                    </div>
+                </div>
+                <div class="gallery-item">
+                    <img src="https://images.unsplash.com/photo-1623874228601-f4193c7b1818?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                        alt="Home Workout">
+                    <div class="gallery-overlay">
+                        <h4>Home Workouts</h4>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Exercises Section -->
+    <section id="exercises" class="exercises-section">
+        <div class="container">
+            <h2 class="section-title">Explore Workouts</h2>
+
+            <!-- Category Showcases -->
+            <div class="category-showcase">
+                <div class="category-item">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1544367563-12123d8965cd?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                            alt="Yoga">
+                        <div class="category-overlay">
+                            <h3>Yoga</h3>
+                        </div>
+                    </div>
+                    <div class="category-definition">
+                        <p>Find inner peace and flexibility through ancient yoga practices. Improve balance, reduce
+                            stress, and enhance mind-body connection with guided poses and breathing techniques.</p>
+                    </div>
+                </div>
+                <div class="category-item">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1476480862126-209bfaa8edc8?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                            alt="Cardio">
+                        <div class="category-overlay">
+                            <h3>Cardio</h3>
+                        </div>
+                    </div>
+                    <div class="category-definition">
+                        <p>Boost your heart health and endurance with high-energy cardiovascular workouts. Burn
+                            calories, increase stamina, and improve overall fitness through dynamic movements.</p>
+                    </div>
+                </div>
+                <div class="category-item">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                            alt="Strength">
+                        <div class="category-overlay">
+                            <h3>Strength</h3>
+                        </div>
+                    </div>
+                    <div class="category-definition">
+                        <p>Build muscle mass and increase power with resistance training. Develop functional strength,
+                            improve bone density, and sculpt your physique with progressive overload techniques.</p>
+                    </div>
+                </div>
+                <div class="category-item">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                            alt="Weight Loss">
+                        <div class="category-overlay">
+                            <h3>Weight Loss</h3>
+                        </div>
+                    </div>
+                    <div class="category-definition">
+                        <p>Achieve your weight loss goals with targeted fat-burning exercises. Combine cardio and
+                            strength training to maximize calorie burn and boost metabolism for sustainable results.</p>
+                    </div>
+                </div>
+                <div class="category-item">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1599901860904-17e6ed7083a0?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+                            alt="Flexibility">
+                        <div class="category-overlay">
+                            <h3>Flexibility</h3>
+                        </div>
+                    </div>
+                    <div class="category-definition">
+                        <p>Enhance your range of motion and prevent injuries with stretching routines. Improve mobility,
+                            reduce muscle tension, and maintain joint health through consistent flexibility work.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Filters -->
+            <div class="filters">
+                <button class="filter-btn active" onclick="filterExercises('All')">All Workouts</button>
+                <button class="filter-btn" onclick="filterExercises('Yoga')">Yoga</button>
+                <button class="filter-btn" onclick="filterExercises('Cardio')">Cardio</button>
+                <button class="filter-btn" onclick="filterExercises('Strength')">Strength</button>
+                <button class="filter-btn" onclick="filterExercises('Weight Loss')">Weight Loss</button>
+                <button class="filter-btn" onclick="filterExercises('Flexibility')">Flexibility</button>
+            </div>
+
+            <!-- Exercise Grid -->
+            <div class="exercise-grid" id="exerciseGrid">
+                <div class="card">
+                    <div class="card-content">
+                        <h3>Loading exercises...</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section (At the End) -->
+    <section id="about" class="about-section">
+        <div class="container">
+            <h2 class="section-title">About FitLife</h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Your Personal Fitness Companion</h3>
+                    <p>FitLife is more than just a fitness app—it's your complete wellness partner. We believe that
+                        everyone deserves access to professional-grade fitness guidance, regardless of their experience
+                        level or location.</p>
+
+                    <h3>Our Mission</h3>
+                    <p>To empower individuals worldwide to achieve their fitness goals through expert-curated workouts,
+                        personalized training plans, and a supportive community. We're committed to making fitness
+                        accessible, enjoyable, and sustainable for everyone.</p>
+
+                    <h3>What We Offer</h3>
+                    <ul class="about-list">
+                        <li><i class="fas fa-check-circle"></i> Professional workout plans designed by certified
+                            trainers</li>
+                        <li><i class="fas fa-check-circle"></i> Comprehensive exercise library with detailed
+                            instructions</li>
+                        <li><i class="fas fa-check-circle"></i> Progress tracking and analytics</li>
+                        <li><i class="fas fa-check-circle"></i> Downloadable guides for offline access</li>
+                        <li><i class="fas fa-check-circle"></i> Community support and motivation</li>
+                    </ul>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1571019613454-1cb2f99b2d8b?ixlib=rb-4.0.3&amp;auto=format&amp;fit=crop&amp;w=1470&amp;q=80"
+                        alt="Fitness Training">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Auth Modal -->
+    <div class="auth-modal" id="authModal">
+        <div class="auth-box">
+            <button class="close-btn" onclick="closeAuthModal()">&times;</button>
+            <h2 id="authTitle">Login</h2>
+            <form id="authForm" onsubmit="handleAuth(event)">
+                <input type="email" id="email" class="auth-input" placeholder="Email" required>
+                <input type="password" id="password" class="auth-input" placeholder="Password" required>
+                <button type="submit" class="hero-btn" style="width: 100%">Submit</button>
+            </form>
+            <p style="margin-top: 15px; opacity: 0.7; cursor: pointer;" onclick="toggleAuthMode()" id="authSwitch">
+                Don't have an account? Register
+            </p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
